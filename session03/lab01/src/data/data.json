@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "name": "iPhone",
+        "price": 1000
+    },
+    {
+        "id": 2,
+        "name": "iPad",
+        "price": 800
+    },
+    {
+        "id": 3,
+        "name": "MacBook",
+        "price": 2000
+    },
+    {
+        "id": 4,
+        "name": "Apple Watch",
+        "price": 400
+    },
+    {
+        "id": 5,
+        "name": "AirPods",
+        "price": 200
+    },
+    {
+        "id": 6,
+        "name": "Apple TV",
+        "price": 300
+    },
+    {
+        "id": 7,
+        "name": "HomePod",
+        "price": 350
+    },
+    {
+        "id": 8,
+        "name": "iMac",
+        "price": 2500
+    },
+    {
+        "id": 9,
+        "name": "Mac Mini",
+        "price": 1500
+    },
+    {
+        "id": 10,
+        "name": "Mac Pro",
+        "price": 6000
+    }
+]
