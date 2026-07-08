@@ -5,7 +5,7 @@ import { Header } from '../components/Header';
 import { NavBar } from '../components/NavBar';
 import { About } from './About';
 import { Home } from './Home';
-import { Products } from './Products';
+import Products from './Products';
 
 export const Pages: React.FC = () => {
     return (
@@ -16,7 +16,7 @@ export const Pages: React.FC = () => {
                     <Routes>
                         <Route index element={<Home />} />
                         <Route path="/about" element={<About />} />
-                        <Route path="/products" element={<Products />} />
+                        <Route path="/products/*" element={<Products />} />
                     </Routes>
                 </BrowserRouter>
             <Footer />
